@@ -1,0 +1,21 @@
+/* Article-specific subtitle and Word-supplied figure/list treatment. */
+.article-subtitle {
+  margin: -2px 0 12px;
+  max-width: 630px;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 300;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+.article-body .citation { font-size: .78em; vertical-align: super; }
+.article-body .citation a { text-decoration: none; }
+.article-body .article-list { margin: 0 0 20px; padding-left: 1.35rem; }
+.article-body .article-list li { margin: 0 0 10px; padding-left: .2rem; }
+.article-figure { margin: 30px 0 28px; }
+.article-figure img { display: block; width: 100%; height: auto; }
+.article-figure figcaption { margin-top: 10px; font-size: 13px; line-height: 1.5; color: var(--ink-faint); }
+@media (max-width: 820px) {
+  .article-subtitle { font-size: 21px; margin-top: 0; }
+  .article-figure { margin: 24px 0; }
+}
